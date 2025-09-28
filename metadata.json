@@ -1,0 +1,5 @@
+{
+  "name": "Portrait Profile Pro",
+  "description": "An AI-powered application to professionally edit portrait photos for profiles. Users can upload an image, change outfits, retouch skin, alter backgrounds, and apply professional filters, all powered by Gemini.",
+  "requestFramePermissions": []
+}
